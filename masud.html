@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Masud Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      
+      background-color: #0c0f2c;
+      color: #fff;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background-color: #0c0f2c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 80px;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #e63946;
+      
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 100px 80px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 550px;
+    }
+
+    .hero-text h2 {
+      color: #e63946;
+      
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+
+      margin-bottom: 15px;
+     display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .hero-text p {
+      color: #ccc;
+      font-size: 1rem;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .hero img {
+      width: 340px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+  
+    .about {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 100px 80px;
+      background-color: #0c0f2c;
+      flex-wrap: wrap-reverse;
+    }
+
+    .about img {
+      width: 340px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .about-text {
+      max-width: 550px;
+    }
+
+    .about-text h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: #ccc;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .about-text div p {
+      margin: 5px 0;
+    }
+
+  
+    button {
+      background-color: #ff0318;
+      color: #fff;
+        font-size: 1rem;
+        padding: 5px;
+
+    }
+
+    @media (max-width: 900px) {
+      .hero, .about {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .hero img, .about img {
+        width: 60%;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">MASUD</div>
+    <nav>
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Services">Services</a></li>
+        <li><a href="#Portfolio">Portfolio</a></li>
+        <li><a href="#Blog">Blog</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero" id="Home">
+    <div class="hero-text">
+      <h2>WELCOME!</h2>
+      <h1>I Am Web Designer |</h1>
+      <p>I'm a Web Developer with extensive experience for over 5 years. My expertise is to create and design websites, graphics, and more...</p>
+      
+    
+    </div>
+
+    <img src="images/Screenshot 2025-11-12 111253.png" alt="Masud Image">
+  </section>
+
+
+  <section class="about" id="About">
+    <img src="images/Screenshot 2025-11-12 111253.png" alt="Masud Image 2">
+
+    <div class="about-text">
+      <h3>Hello, I Am Masud Iqbal</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Integer tellus est, finibus ut congue sed, faucibus ut dui. Sed congue mi dolor, id dapibus leo elementum posuere.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maxime cupiditate enim labore voluptate sit, distinctio modi quas laboriosam.</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta at fugiat vitae beatae adipisci voluptates nemo delectus natus doloremque architecto doloribus sapiente, omnis excepturi, eaque rerum sequi corporis odio labore!</p>
+      <div>
+        <p>Name: Masud Iqbal</p>
+        <p>Age: 30</p>
+        <p>Address: Karachi, Pakistan</p>
+        <p>Phone: +00 820-585-1321</p>
+        <p>Email: example@gmail.com</p>
+        <button>Download Cv</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
